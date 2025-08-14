@@ -1,0 +1,17 @@
+body{
+	background-color: yellow;
+	/*color:red;*/
+}
+h1{
+	color:red;
+}
+
+p{
+	color:blue;
+	background-color:aquamarine;
+}
+
+img{
+	height:200px;
+	width:200px;
+}
